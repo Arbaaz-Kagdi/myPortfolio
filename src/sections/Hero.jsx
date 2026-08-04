@@ -3,7 +3,7 @@ import OnlineStatus from "../components/common/OnlineStatus";
 
 const Hero = () => {
   return (
-    <div className=" flex justify-center items-center flex-col">
+    <div className=" flex justify-center gap-3 items-center flex-col">
       <p className="text-4xl sm:text-5xl md:text-6xl font-medium text-black dark:text-white tracking-tight leading-none text-center">
         {siteConfig.name}
       </p>

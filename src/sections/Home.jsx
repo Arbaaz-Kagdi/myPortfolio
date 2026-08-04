@@ -7,7 +7,7 @@ const MediaIcon = [
     icon: Icon.navIcon.LinkedIn,
   },
   { href: "mailto:arbaazkagdi@gmail.com", icon: Icon.navIcon.Email },
-  { href: "https://x.com/1Arun_", icon: Icon.socialIcons.Twitter },
+  { href: "https://x.com/KArbaaz38798", icon: Icon.socialIcons.Twitter },
   {
     href: "/resume/Arbaaz_Kagdi_Resume.pdf",
     icon: Icon.navIcon.Download,

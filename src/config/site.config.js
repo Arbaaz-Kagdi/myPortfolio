@@ -7,7 +7,7 @@ const siteConfig = {
     toggleEnabled: true,
   },
   socials: {
-    github: "https://github.com/1-arun",
+    github: "https://github.com/Arbaaz-Kagdi",
     linkedIn: "https://www.linkedin.com/in/arbaazkagdi/",
     x: "https://x.com/KArbaaz38798",
     email: "arbaazkagdi@gmail.com",

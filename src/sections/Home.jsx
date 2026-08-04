@@ -1,17 +1,17 @@
 import { Icon } from "../assets/index";
 
 const MediaIcon = [
-  { href: "https://github.com/1-arun", icon: Icon.navIcon.Github },
+  { href: "https://github.com/Arbaaz-Kagdi", icon: Icon.navIcon.Github },
   {
-    href: "https://www.linkedin.com/in/codeswitharun/",
+    href: "https://www.linkedin.com/in/arbaazkagdi/",
     icon: Icon.navIcon.LinkedIn,
   },
-  { href: "mailto:codeswitharun@gmail.com", icon: Icon.navIcon.Email },
+  { href: "mailto:arbaazkagdi@gmail.com", icon: Icon.navIcon.Email },
   { href: "https://x.com/1Arun_", icon: Icon.socialIcons.Twitter },
   {
-    href: "/resume/Arun_Frontend_2PlusYears.pdf",
+    href: "/resume/Arbaaz_Kagdi_Resume.pdf",
     icon: Icon.navIcon.Download,
-    download: "Arun_Frontend_2PlusYears.pdf",
+    download: "Arbaaz_Kagdi_Resume.pdf",
   },
 ];
 

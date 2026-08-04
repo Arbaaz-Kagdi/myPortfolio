@@ -14,7 +14,7 @@ export default function Contacts() {
         {/* Schedule Meeting Button */}
         <div className="mb-6 flex justify-center">
           <a
-            href="https://cal.com/arun-ngksw2"
+            href="https://cal.com/arbaazkagdi"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-lg border border-gray-300 px-5 py-2.5 text-sm font-semibold text-zinc-700 transition-colors hover:bg-gray-100 dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800"

@@ -11,7 +11,7 @@ const About = () => {
   ];
 
   const stats = [
-    { number: "2+", label: "Years professional exp." },
+    { number: "3+", label: "Years professional exp." },
     { number: "Full", label: "Stack in progress" },
     { number: "MVP", label: "Mindset & delivery" },
   ];
@@ -22,9 +22,9 @@ const About = () => {
 
       <div className="mt-6">
         <p className="text-xs sm:text-sm md:text-base text-gray-700 dark:text-gray-300 leading-relaxed font-light">
-          I am a dedicated recent graduate with{" "}
+          I am a dedicated Developer with{" "}
           <span className="font-semibold text-black dark:text-white">
-            2 years of professional frontend experience
+            3+ years of professional frontend experience
           </span>
           , currently expanding into backend development. I collaborate with
           teams and stakeholders to deliver{" "}
@@ -32,7 +32,7 @@ const About = () => {
             innovative, user-focused solutions
           </span>
           . Passionate about crafting engaging user interfaces — I am actively
-          seeking opportunities to leverage my frontend expertise in impactful
+          seeking opportunities to leverage my development expertise in impactful
           projects.
         </p>
       </div>

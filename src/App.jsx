@@ -69,7 +69,7 @@ export default function App() {
         
         {/* Footer fixed to bottom */}
         <footer className="w-full text-center py-6 mt-auto text-sm text-gray-600 dark:text-gray-400 font-medium z-10">
-          &copy; 2026 Arbaaz Kagdi
+          Copyright &copy; 2026 Arbaaz Kagdi
         </footer>
       </div>
     </ThemeProvider>

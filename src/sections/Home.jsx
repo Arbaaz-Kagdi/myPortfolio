@@ -22,8 +22,7 @@ const Home = ({ setActiveSection }) => {
         Welcome to My Portfolio{" "}
       </h1>
       <p className="text-sm sm:text-base md:text-lg font-normal text-gray-700 dark:text-[#a3a3a3] mb-7 text-center px-2 sm:px-0 leading-relaxed">
-        Crafting digital experience with code and creativity. Tech Enthusiast
-        turned Software Enginner. I love building things and helping people.
+        Behind every good website is a lot of thought, and that's exactly what I bring to the table as a Software Engineer.
       </p>
       <div className="flex flex-col justify-center items-center w-full px-2 sm:px-0">
         <div className="mb-6 flex w-full max-w-sm flex-row items-center justify-between gap-3 sm:max-w-none sm:justify-center sm:gap-6 md:gap-8">

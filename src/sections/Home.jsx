@@ -1,4 +1,5 @@
 import { Icon } from "../assets/index";
+import siteConfig from "../config/site.config";
 
 const MediaIcon = [
   { href: "https://github.com/Arbaaz-Kagdi", icon: Icon.navIcon.Github },
@@ -7,11 +8,14 @@ const MediaIcon = [
     icon: Icon.navIcon.LinkedIn,
   },
   { href: "mailto:arbaazkagdi@gmail.com", icon: Icon.navIcon.Email },
-  { href: "https://x.com/KArbaaz38798", icon: Icon.socialIcons.Twitter },
   {
-    href: "/resume/Arbaaz-Kagdi-Resume.pdf",
+    href: siteConfig.socials.instagram,
+    icon: Icon.socialIcons.Instagram,
+  },
+  {
+    href: "/resume/Arbaaz_Kagdi_Frontend.pdf",
     icon: Icon.navIcon.Download,
-    download: "Arbaaz-Kagdi-Resume.pdf",
+    download: "Arbaaz_Kagdi_Frontend.pdf",
   },
 ];
 

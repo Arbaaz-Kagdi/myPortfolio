@@ -9,7 +9,7 @@ const siteConfig = {
   socials: {
     github: "https://github.com/Arbaaz-Kagdi",
     linkedIn: "https://www.linkedin.com/in/arbaazkagdi/",
-    x: "https://x.com/KArbaaz38798",
+    instagram: "https://www.instagram.com/sanctionedarbaazkagdi/",
     email: "arbaazkagdi@gmail.com",
   },
 };

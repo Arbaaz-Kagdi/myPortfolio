@@ -1,5 +1,5 @@
 import SectionTitle from "../components/layout/SectionTitle";
-import { Mail, Calendar, Twitter, Linkedin } from "lucide-react";
+import { Mail, Calendar, Instagram, Linkedin } from "lucide-react";
 import siteConfig from "../config/site.config";
 
 export default function Contacts() {
@@ -30,8 +30,7 @@ export default function Contacts() {
             Get in Touch
           </h3>
           <p className="mb-5 leading-relaxed text-zinc-600 dark:text-zinc-300">
-            Want to chat? Just shoot me a dm on twitter, or directly on my
-            contact. Feel free to reach out via email also
+            Want to chat? Send me a DM on Instagram, or reach out via email.
           </p>
 
           {/* Contact Methods */}
@@ -54,25 +53,25 @@ export default function Contacts() {
               </div>
             </a>
 
-            {/* Twitter/X */}
+            {/* Instagram */}
             <a
-              href={siteConfig.socials.x}
+              href={siteConfig.socials.instagram}
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4 transition-colors hover:bg-gray-200 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
             >
               <div className="rounded-lg border border-gray-300 bg-white p-3 transition-colors dark:border-zinc-700 dark:bg-zinc-900">
-                <Twitter
+                <Instagram
                   size={20}
                   className="text-zinc-700 dark:text-zinc-200"
                 />
               </div>
               <div>
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 sm:text-sm">
-                  Twitter / X
+                  Instagram
                 </p>
                 <p className="text-sm font-semibold text-zinc-900 dark:text-zinc-100 sm:text-base">
-                  @KArbaaz38798
+                  @sanctionedarbaazkagdi
                 </p>
               </div>
             </a>

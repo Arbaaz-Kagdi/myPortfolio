@@ -13,9 +13,8 @@ import {
     ArrowRight,
     Share2,
     ExternalLink,
+    Instagram,
      } from "lucide-react";
-
-import XIcon from '@mui/icons-material/X';
 
 export const navIcon = {
     SunIcon : Sun,
@@ -36,6 +35,5 @@ export const navIcon = {
 }
 
 export const socialIcons = {
-   Twitter:  XIcon,
-
+   Instagram: Instagram,
 }

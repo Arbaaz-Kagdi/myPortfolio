@@ -2,7 +2,6 @@ export default function SectionTitle({ title, subtitle }) {
   return (
     <div>
       <div className="flex items-center gap-3 mb-4">
-        <div className="h-px w-8 bg-green-500"></div>
         <p className="text-green-500 text-xs sm:text-sm font-medium tracking-wide uppercase">
           {subtitle}
         </p>

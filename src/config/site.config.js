@@ -1,7 +1,6 @@
 const siteConfig = {
   name: "Arbaaz Kagdi",
-  title: "Frontend Developer",
-  online: true,
+  title: "Frontend / Fullstack Developer",
   theme: {
     default: "dark",
     toggleEnabled: true,

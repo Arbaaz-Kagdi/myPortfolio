@@ -1,5 +1,4 @@
 import siteConfig from "../config/site.config";
-import OnlineStatus from "../components/common/OnlineStatus";
 
 const Hero = () => {
   return (
@@ -12,7 +11,6 @@ const Hero = () => {
         <p className="text-base sm:text-lg md:text-xl font-normal text-gray-700 dark:text-gray-300 tracking-tight">
           {siteConfig.title}
         </p>
-        <OnlineStatus isOnline={siteConfig.online} />
       </div>
     </div>
   );

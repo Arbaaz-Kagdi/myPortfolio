@@ -20,7 +20,7 @@ const About = () => {
 
       <div className="mt-6">
         <p className="text-xs sm:text-sm md:text-base text-gray-700 dark:text-gray-300 leading-relaxed font-light">
-          I am a Frontend Developer that specializes in design and delivery of enterprise grade, customer facing applications. A
+          I am a Frontend / Fullstack Developer that specializes in design and delivery of enterprise grade, customer facing applications. A
           product that is accessible, responsive and built to define standards, reviewed for quality and maintained at scale.
           My work spans the full lifecycle from translating business and product requirements into technical specifications,
           component architecture and integration with backend services along with deployment. The focus throughout is

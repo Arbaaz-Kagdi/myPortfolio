@@ -24,15 +24,23 @@ export default function Experiences() {
                   <h3 className="text-lg sm:text-xl font-semibold text-zinc-900 dark:text-zinc-100">
                     {exp.company}
                   </h3>
-                  <p className="mt-1 text-sm font-medium text-green-500 dark:text-green-400">
-                    {exp.position}
-                  </p>
-                  <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-                    {exp.date}
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-                    {exp.description}
-                  </p>
+                  <div className="mt-4 space-y-6">
+                    {exp.roles.map((role) => (
+                      <div key={role.id}>
+                        <p className="text-sm font-medium text-green-500 dark:text-green-400">
+                          {role.position}
+                        </p>
+                        <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
+                          {role.date}
+                        </p>
+                        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                          {role.responsibilities.map((responsibility) => (
+                            <li key={responsibility}>{responsibility}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             ))}

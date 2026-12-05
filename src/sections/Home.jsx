@@ -12,11 +12,6 @@ const MediaIcon = [
     href: siteConfig.socials.instagram,
     icon: Icon.socialIcons.Instagram,
   },
-  {
-    href: "/resume/Arbaaz_Kagdi_Resume.pdf",
-    icon: Icon.navIcon.Download,
-    download: "Arbaaz_Kagdi_Resume.pdf",
-  },
 ];
 
 const Home = ({ setActiveSection }) => {
@@ -26,7 +21,7 @@ const Home = ({ setActiveSection }) => {
         Welcome to My Portfolio{" "}
       </h1>
       <p className="text-sm sm:text-base md:text-lg font-normal text-gray-700 dark:text-[#a3a3a3] mb-7 text-center px-2 sm:px-0 leading-relaxed">
-        Behind every good website is a lot of thought, and that's exactly what I bring to the table as a Software Engineer.
+        I build fast, accessible React, TypeScript and JavaScript applications for banking and enterprise customers. 4+ years of experience. Open to React and Full Stack roles.
       </p>
       <div className="flex flex-col justify-center items-center w-full px-2 sm:px-0">
         <div className="mb-6 flex w-full max-w-sm flex-row items-center justify-between gap-3 sm:max-w-none sm:justify-center sm:gap-6 md:gap-8">
@@ -38,13 +33,13 @@ const Home = ({ setActiveSection }) => {
             View Projects{" "}
             <span>{<Icon.navIcon.ArrowRight className="ml-2 p-1" />}</span>
           </button>
-          <button
-            type="button"
-            onClick={() => setActiveSection("contact")}
+          <a
+            href="/resume/Arbaaz_Kagdi_Resume.pdf"
+            download="Arbaaz_Kagdi_Resume.pdf"
             className="rounded-md border border-gray-300 bg-black p-2 text-sm text-white hover:bg-zinc-900 dark:border-zinc-900 dark:text-white sm:text-base"
           >
-            Contact Me
-          </button>
+            Download Resume
+          </a>
         </div>
         <ul className="flex flex-wrap justify-center items-center gap-6 sm:gap-8 md:gap-12 ">
           {MediaIcon.map(({ href, icon, download }, index) => {

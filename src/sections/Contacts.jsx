@@ -38,16 +38,16 @@ export default function Contacts() {
             {/* Email */}
             <a
               href={`mailto:${siteConfig.socials.email}`}
-              className="group flex items-center gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4 transition-colors hover:bg-gray-200 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
+              className="group grid grid-cols-[48px_minmax(0,1fr)] items-center gap-3 rounded-lg border border-gray-200 bg-gray-100 p-3 transition-colors hover:bg-gray-200 sm:flex sm:gap-4 sm:p-4 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
             >
-              <div className="rounded-lg border border-gray-300 bg-white p-3 transition-colors dark:border-zinc-700 dark:bg-zinc-900">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-gray-300 bg-white transition-colors dark:border-zinc-700 dark:bg-zinc-900">
                 <Mail size={20} className="text-zinc-700 dark:text-zinc-200" />
               </div>
-              <div className="min-w-0">
+              <div className="min-w-0 [overflow-wrap:anywhere]">
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 sm:text-sm">
                   Email
                 </p>
-                <p className="break-all text-sm font-semibold text-zinc-900 dark:text-zinc-100 sm:text-base">
+                <p className="text-sm font-semibold text-zinc-900 dark:text-zinc-100 sm:text-base">
                   {siteConfig.socials.email}
                 </p>
               </div>
@@ -58,15 +58,15 @@ export default function Contacts() {
               href={siteConfig.socials.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4 transition-colors hover:bg-gray-200 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
+              className="group grid grid-cols-[48px_minmax(0,1fr)] items-center gap-3 rounded-lg border border-gray-200 bg-gray-100 p-3 transition-colors hover:bg-gray-200 sm:flex sm:gap-4 sm:p-4 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
             >
-              <div className="rounded-lg border border-gray-300 bg-white p-3 transition-colors dark:border-zinc-700 dark:bg-zinc-900">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-gray-300 bg-white transition-colors dark:border-zinc-700 dark:bg-zinc-900">
                 <Instagram
                   size={20}
                   className="text-zinc-700 dark:text-zinc-200"
                 />
               </div>
-              <div>
+              <div className="min-w-0 [overflow-wrap:anywhere]">
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 sm:text-sm">
                   Instagram
                 </p>
@@ -81,15 +81,15 @@ export default function Contacts() {
               href={siteConfig.socials.linkedIn}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4 transition-colors hover:bg-gray-200 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
+              className="group grid grid-cols-[48px_minmax(0,1fr)] items-center gap-3 rounded-lg border border-gray-200 bg-gray-100 p-3 transition-colors hover:bg-gray-200 sm:flex sm:gap-4 sm:p-4 dark:border-zinc-800 dark:bg-zinc-800 dark:hover:bg-zinc-700"
             >
-              <div className="rounded-lg border border-gray-300 bg-white p-3 transition-colors dark:border-zinc-700 dark:bg-zinc-900">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-gray-300 bg-white transition-colors dark:border-zinc-700 dark:bg-zinc-900">
                 <Linkedin
                   size={20}
                   className="text-zinc-700 dark:text-zinc-200"
                 />
               </div>
-              <div>
+              <div className="min-w-0 [overflow-wrap:anywhere]">
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 sm:text-sm">
                   LinkedIn
                 </p>

@@ -36,13 +36,13 @@ A responsive personal portfolio for **Arbaaz Kagdi**, Frontend / Fullstack Devel
 
 ## Featured Project
 
-### Trailer's Dashboard
+### Watowatch (TV Show and Movie Advisor)
 
-A real-time trailer discovery dashboard for browsing popular movies and TV shows with dynamic tracking and live trends.
+TV show and movie discovery app with live search suggestions, genre filters, streaming availability and an in-app trailer player.
 
 - Live demo: https://trailersearch.vercel.app/
 - Source code: https://github.com/Arbaaz-Kagdi/tv-show-website
-- Stack: React.js, TypeScript, Tailwind CSS, Shadcn, Next.js, The Movie Database API
+- Stack: React, TypeScript, Tailwind CSS, React Router, Axios, The Movie Database API, Vite
 
 ## Getting Started
 

@@ -1,16 +1,16 @@
 const projectsData = [
   {
     id: 4,
-    title: "Trailer's Dashboard",
+    title: "Watowatch",
     description:
-      "Built a real-time trailer watching dashboard with dynamic tracking and live trends.",
+      "TV show and movie discovery app with live search suggestions, genre filters, streaming availability and an in-app trailer player.",
     technologies: [
       "React.js",
       "TypeScript",
       "Tailwind CSS",
-      "Shadcn",
-      "Next.js",
-      "Themoviedb API",
+      "React Router",
+      "The Movie Database API",
+      "Vite",
     ],
     codeLink: "https://github.com/Arbaaz-Kagdi/tv-show-website",
     liveLink: "https://trailersearch.vercel.app/",

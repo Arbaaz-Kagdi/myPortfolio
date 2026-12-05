@@ -13,9 +13,9 @@ const MediaIcon = [
     icon: Icon.socialIcons.Instagram,
   },
   {
-    href: "/resume/Arbaaz_Kagdi_Frontend.pdf",
+    href: "/resume/Arbaaz_Kagdi_Resume.pdf",
     icon: Icon.navIcon.Download,
-    download: "Arbaaz_Kagdi_Frontend.pdf",
+    download: "Arbaaz_Kagdi_Resume.pdf",
   },
 ];
 

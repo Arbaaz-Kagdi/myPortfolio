@@ -24,11 +24,11 @@ const Home = ({ setActiveSection }) => {
         I build fast, accessible React, TypeScript and JavaScript applications for banking and enterprise customers. 4+ years of experience. Open to React and Full Stack roles.
       </p>
       <div className="flex flex-col justify-center items-center w-full px-2 sm:px-0">
-        <div className="mb-6 flex w-full max-w-sm flex-row items-center justify-between gap-3 sm:max-w-none sm:justify-center sm:gap-6 md:gap-8">
+        <div className="mb-6 flex w-full max-w-sm flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center sm:gap-6 md:gap-8">
           <button
             type="button"
             onClick={() => setActiveSection("project")}
-            className="flex items-center rounded-md bg-white p-2 text-sm text-black transition-colors hover:bg-gray-100 sm:text-base"
+            className="flex w-full items-center justify-center rounded-md bg-white p-2 text-sm text-black transition-colors hover:bg-gray-100 sm:w-auto sm:text-base"
           >
             View Projects{" "}
             <span>{<Icon.navIcon.ArrowRight className="ml-2 p-1" />}</span>
@@ -36,7 +36,7 @@ const Home = ({ setActiveSection }) => {
           <a
             href="/resume/Arbaaz_Kagdi_Resume.pdf"
             download="Arbaaz_Kagdi_Resume.pdf"
-            className="rounded-md border border-gray-300 bg-black p-2 text-sm text-white hover:bg-zinc-900 dark:border-zinc-900 dark:text-white sm:text-base"
+            className="w-full rounded-md border border-gray-300 bg-black p-2 text-center text-sm text-white hover:bg-zinc-900 dark:border-zinc-900 dark:text-white sm:w-auto sm:text-base"
           >
             Download Resume
           </a>

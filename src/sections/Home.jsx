@@ -21,7 +21,7 @@ const Home = ({ setActiveSection }) => {
         Welcome to My Portfolio{" "}
       </h1>
       <p className="text-sm sm:text-base md:text-lg font-normal text-gray-700 dark:text-[#a3a3a3] mb-7 text-center px-2 sm:px-0 leading-relaxed">
-        I build fast, accessible React, TypeScript and JavaScript applications for banking and enterprise customers. 4+ years of experience. Open to React and Full Stack roles.
+        I build fast, accessible React, TypeScript and JavaScript applications for banking and enterprise customers. 4+ years of experience. Open to Frontend and Full Stack roles.
       </p>
       <div className="flex flex-col justify-center items-center w-full px-2 sm:px-0">
         <div className="mb-6 flex w-full max-w-sm flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center sm:gap-6 md:gap-8">
